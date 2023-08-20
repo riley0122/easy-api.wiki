@@ -13,3 +13,5 @@ You can import them as such:
 ```js
 const { error, authprovider } = require('../server');
 ```
+
+[Find out how to use them](https://github.com/lucasammer/easy-api/wiki/using-the-standard-'modules') 
