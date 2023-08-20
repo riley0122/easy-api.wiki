@@ -7,4 +7,4 @@
 4. Open your newly created file in the 'api' folder.
 
 5. Write your code!
-All the code you write will have to follow some basics.
+All the code you write will have to follow [some basics](https://github.com/lucasammer/easy-api/wiki/Writing-an-endpoints-code).
